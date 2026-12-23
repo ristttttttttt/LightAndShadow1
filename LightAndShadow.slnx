@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LightAndShadow.Model/LightAndShadow.Model.csproj" />
+  <Project Path="LightAndShadow.Tests/LightAndShadow.Tests.csproj" />
+  <Project Path="LightAndShadow.View/LightAndShadow.View.csproj" />
+</Solution>
